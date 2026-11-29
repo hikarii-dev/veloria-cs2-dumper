@@ -3,6 +3,6 @@
 namespace CS2Dumper {
 public static class Info {
 public const uint BuildNumber = 26879581;
-public const string Timestamp = "2026-11-29 02:49:23 UTC";
+public const string Timestamp = "2026-11-29 11:31:28 UTC";
 }
 }
