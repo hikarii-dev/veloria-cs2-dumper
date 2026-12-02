@@ -4,5 +4,5 @@
 
 namespace cs2_dumper {
 constexpr auto build_number = 27045800;
-constexpr auto timestamp = "2026-12-01 16:27:04 UTC";
+constexpr auto timestamp = "2026-12-02 14:02:41 UTC";
 } // namespace cs2_dumper
