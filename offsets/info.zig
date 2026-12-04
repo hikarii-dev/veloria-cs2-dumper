@@ -2,5 +2,5 @@
 
 pub const cs2_dumper = struct {
 pub const build_number: u32 = 27045800;
-pub const timestamp: []const u8 = "2026-12-04 09:07:42 UTC";
+pub const timestamp: []const u8 = "2026-12-04 18:16:12 UTC";
 };
