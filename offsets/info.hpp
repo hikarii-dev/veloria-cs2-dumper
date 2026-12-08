@@ -3,6 +3,6 @@
 #include <cstddef>
 
 namespace cs2_dumper {
-constexpr auto build_number = 27045800;
-constexpr auto timestamp = "2026-12-07 20:03:28 UTC";
+constexpr auto build_number = 27215354;
+constexpr auto timestamp = "2026-12-08 06:51:45 UTC";
 } // namespace cs2_dumper
